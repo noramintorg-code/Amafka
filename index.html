@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amafka · Editorial de fotografía</title>
+  <script>
+    document.documentElement.dataset.bsTheme = localStorage.getItem('amafka-tema') ||
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="barra container-fluid">
+    <a class="marca" href="#">
+      <svg viewBox="0 0 32 16" aria-hidden="true"><path d="M1 5q7-7 15 0t15 0M1 12q7-7 15 0t15 0"/></svg>
+      AMAFKA
+    </a>
+    <nav aria-label="Principal">
+      <a href="#" aria-current="page">Inicio</a>
+      <a href="#">Historias</a>
+      <a href="#">Sesiones</a>
+      <a href="#">Nosotros</a>
+      <a href="#">Contacto</a>
+    </nav>
+    <div class="acciones">
+      <button id="tema" type="button">Modo noche</button>
+      <a class="reservar" href="#">Reservar</a>
+    </div>
+  </header>
+
+  <main class="hero container-fluid">
+    <div class="col-lado izq">
+      <h1>Fotos que se sienten<br> como un abrazo<br> guardado.</h1>
+      <section class="hoy">
+        <h2>Hoy y siempre</h2>
+        <p>No sabemos qué instante se volverá el recuerdo más valioso de nuestra vida. Por eso cuidamos cada mirada, cada risa y cada abrazo con calma, para que siempre tengas un lugar cálido al cual volver.</p>
+      </section>
+    </div>
+
+    <div class="galeria">
+      <div class="pila">
+        <figure class="foto"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=80" alt="Pareja el día de su boda"><figcaption>Volver a ti</figcaption></figure>
+        <figure class="foto"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80" alt="Celebración de boda"><figcaption>El sí</figcaption></figure>
+        <figure class="foto"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=700&q=80" alt="Detalles de una ceremonia"><figcaption>Los detalles</figcaption></figure>
+        <figure class="foto"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=700&q=80" alt="Novios abrazados"><figcaption>Cerquita</figcaption></figure>
+        <figure class="foto"><img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=700&q=80" alt="Retrato de pareja"><figcaption>Nosotros dos</figcaption></figure>
+      </div>
+      <div class="progreso">
+        <span class="contador">01 / 05</span>
+        <span class="linea"><span id="avance"></span></span>
+      </div>
+    </div>
+
+    <div class="col-lado der">
+      <section class="calma">
+        <p>Cada sesión está hecha con amor, sin prisas y con mucho corazón.</p>
+      </section>
+      <footer class="pie">
+        <button id="siguiente" type="button" aria-label="Siguiente foto">→</button>
+      </footer>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

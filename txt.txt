@@ -1,0 +1,7 @@
+prompt: adjunta imagen de paleta de colores y hero de referencia.
+
+vamos a crear de cero una pagina web para una editorial de fotografia llamada Amafka. Haremos todo parte por parte. 
+
+Quiero que se utilice estrictamente la paleta de colores de la imagen adjunta. Deberá tener un modo noche asi que ajusta una paleta de colores adecuada para el modo noche.
+
+quiero que hagas el hero tal cual como el de la imagen adjunta de referencia. Las letras grandes que digan: Fotos que se sienten como un abrazo guardado.
